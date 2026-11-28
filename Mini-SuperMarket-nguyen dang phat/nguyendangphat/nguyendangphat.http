@@ -1,0 +1,6 @@
+@nguyendangphat_HostAddress = http://localhost:5191
+
+GET {{nguyendangphat_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
