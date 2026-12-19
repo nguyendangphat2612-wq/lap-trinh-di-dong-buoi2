@@ -1,0 +1,14 @@
+D:\Mini-SuperMarket-dangphat-buoi4-fixed\Mini-SuperMarket-dangphat\MiniSupermarket.WinForms\bin\Debug\net8.0-windows\MiniSupermarket.WinForms.exe
+D:\Mini-SuperMarket-dangphat-buoi4-fixed\Mini-SuperMarket-dangphat\MiniSupermarket.WinForms\bin\Debug\net8.0-windows\MiniSupermarket.WinForms.deps.json
+D:\Mini-SuperMarket-dangphat-buoi4-fixed\Mini-SuperMarket-dangphat\MiniSupermarket.WinForms\bin\Debug\net8.0-windows\MiniSupermarket.WinForms.runtimeconfig.json
+D:\Mini-SuperMarket-dangphat-buoi4-fixed\Mini-SuperMarket-dangphat\MiniSupermarket.WinForms\bin\Debug\net8.0-windows\MiniSupermarket.WinForms.dll
+D:\Mini-SuperMarket-dangphat-buoi4-fixed\Mini-SuperMarket-dangphat\MiniSupermarket.WinForms\bin\Debug\net8.0-windows\MiniSupermarket.WinForms.pdb
+D:\Mini-SuperMarket-dangphat-buoi4-fixed\Mini-SuperMarket-dangphat\MiniSupermarket.WinForms\obj\Debug\net8.0-windows\MiniSupermarket.WinForms.GeneratedMSBuildEditorConfig.editorconfig
+D:\Mini-SuperMarket-dangphat-buoi4-fixed\Mini-SuperMarket-dangphat\MiniSupermarket.WinForms\obj\Debug\net8.0-windows\MiniSupermarket.WinForms.AssemblyInfoInputs.cache
+D:\Mini-SuperMarket-dangphat-buoi4-fixed\Mini-SuperMarket-dangphat\MiniSupermarket.WinForms\obj\Debug\net8.0-windows\MiniSupermarket.WinForms.AssemblyInfo.cs
+D:\Mini-SuperMarket-dangphat-buoi4-fixed\Mini-SuperMarket-dangphat\MiniSupermarket.WinForms\obj\Debug\net8.0-windows\MiniSupermarket.WinForms.csproj.CoreCompileInputs.cache
+D:\Mini-SuperMarket-dangphat-buoi4-fixed\Mini-SuperMarket-dangphat\MiniSupermarket.WinForms\obj\Debug\net8.0-windows\MiniSupermarket.WinForms.dll
+D:\Mini-SuperMarket-dangphat-buoi4-fixed\Mini-SuperMarket-dangphat\MiniSupermarket.WinForms\obj\Debug\net8.0-windows\refint\MiniSupermarket.WinForms.dll
+D:\Mini-SuperMarket-dangphat-buoi4-fixed\Mini-SuperMarket-dangphat\MiniSupermarket.WinForms\obj\Debug\net8.0-windows\MiniSupermarket.WinForms.pdb
+D:\Mini-SuperMarket-dangphat-buoi4-fixed\Mini-SuperMarket-dangphat\MiniSupermarket.WinForms\obj\Debug\net8.0-windows\MiniSupermarket.WinForms.genruntimeconfig.cache
+D:\Mini-SuperMarket-dangphat-buoi4-fixed\Mini-SuperMarket-dangphat\MiniSupermarket.WinForms\obj\Debug\net8.0-windows\ref\MiniSupermarket.WinForms.dll
